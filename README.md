@@ -2,6 +2,8 @@
 <img src="./assets/identity.svg" width="100%" alt="Nikhil, Computer Science and Cybersecurity, Straw Hat Pirates flag">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-58a6ff?style=for-the-badge&logo=github&logoColor=0d141e)](https://nikhil00211.github.io) [![GitHub](https://img.shields.io/badge/GitHub-151f2c?style=for-the-badge&logo=github)](https://github.com/Nikhil00211)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhil-g-b723072a5) [![Email](https://img.shields.io/badge/Email-151f2c?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nikhil.gsnaik@gmail.com)
 </div>
 
 ## Selected engineering projects
