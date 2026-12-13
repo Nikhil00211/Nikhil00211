@@ -6,14 +6,17 @@
 
 ## Selected engineering projects
 
-<img src="./assets/projects.svg" width="100%" alt="Architecture diagrams for six engineering projects">
+[![good-bad-analyzer](./assets/project-1.svg)](https://github.com/Nikhil00211/good-bad-analyzer)
 
-- [Nexus Monitor](https://github.com/Nikhil00211/good-bad-analyzer)
-- [Axiom Vision AI](https://github.com/Nikhil00211/smolvlm-realtime-webcam)
-- [Axiom Persona AI](https://github.com/Nikhil00211/AnimeVtuberCompanion)
-- [OWASP Scanner](https://github.com/Nikhil00211/OWASP-Vulnerability-Scanner)
-- [HubSpot Deals ETL](https://github.com/Nikhil00211/hubspot-deals-etl)
-- [Mutual Fund Analytics](https://github.com/Nikhil00211/MutualFundAnalytics)
+[![smolvlm-realtime-webcam](./assets/project-2.svg)](https://github.com/Nikhil00211/smolvlm-realtime-webcam)
+
+[![AnimeVtuberCompanion](./assets/project-3.svg)](https://github.com/Nikhil00211/AnimeVtuberCompanion)
+
+[![OWASP-Vulnerability-Scanner](./assets/project-4.svg)](https://github.com/Nikhil00211/OWASP-Vulnerability-Scanner)
+
+[![hubspot-deals-etl](./assets/project-5.svg)](https://github.com/Nikhil00211/hubspot-deals-etl)
+
+[![MutualFundAnalytics](./assets/project-6.svg)](https://github.com/Nikhil00211/MutualFundAnalytics)
 
 ## Stack
 
@@ -41,11 +44,7 @@
 
 ## Engineering activity
 
-<img src="https://github-readme-stats.vercel.app/api?username=Nikhil00211&show_icons=true&theme=github_dark" alt="GitHub statistics" width="100%">
-
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nikhil00211&theme=github-dark&hide_border=true" alt="Recent contribution activity" width="100%">
-
-<img src="https://streak-stats.demolab.com?user=Nikhil00211&theme=github-dark-blue" alt="Contribution streak" width="100%">
 
 ---
 
