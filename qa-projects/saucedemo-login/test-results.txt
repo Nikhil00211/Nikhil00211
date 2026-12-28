@@ -1,0 +1,8 @@
+test_locked_user_gets_lockout_message (test_login.LoginTests.test_locked_user_gets_lockout_message) ... ok
+test_standard_user_can_see_products (test_login.LoginTests.test_standard_user_can_see_products) ... ok
+test_wrong_password_gets_mismatch_message (test_login.LoginTests.test_wrong_password_gets_mismatch_message) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 37.706s
+
+OK
