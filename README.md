@@ -1,53 +1,26 @@
-<div align="center">
-<img src="./assets/identity.svg" width="100%" alt="Nikhil, Computer Science and Cybersecurity, Straw Hat Pirates flag">
+[![Nikhil G — Cybersecurity, software and data in Bengaluru](./assets/dusk.svg)](https://nikhil00211.github.io/)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-58a6ff?style=for-the-badge&logo=github&logoColor=0d141e)](https://nikhil00211.github.io) [![GitHub](https://img.shields.io/badge/GitHub-151f2c?style=for-the-badge&logo=github)](https://github.com/Nikhil00211)
+<p align="center"><a href="https://nikhil00211.github.io/"><strong>Portfolio</strong></a> · <a href="https://www.linkedin.com/in/nikhil-g-b723072a5">LinkedIn</a> · <a href="mailto:nikhil.gsnaik@gmail.com">Email</a></p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhil-g-b723072a5) [![Email](https://img.shields.io/badge/Email-151f2c?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nikhil.gsnaik@gmail.com)
-</div>
+## Hi, I’m Nikhil
 
-## Selected engineering projects
+I’m studying cybersecurity at A.P.S. College of Engineering in Bengaluru, graduating in April 2027. I like working on the questions that come up after the happy path works. What happens when an account is locked? Which rows disappear when two datasets don’t match?
 
-[![good-bad-analyzer](./assets/project-1.svg)](https://github.com/Nikhil00211/good-bad-analyzer)
+My team won first place at Hack-4-Mini 2.0 with a web security scanner. At Bluestock Fintech, I built SQL schemas and data pipelines for mutual fund analytics.
 
-[![smolvlm-realtime-webcam](./assets/project-2.svg)](https://github.com/Nikhil00211/smolvlm-realtime-webcam)
+**Available for internships and entry-level roles** in cybersecurity, software development and QA.
 
-[![AnimeVtuberCompanion](./assets/project-3.svg)](https://github.com/Nikhil00211/AnimeVtuberCompanion)
+## Selected work
 
-[![OWASP-Vulnerability-Scanner](./assets/project-4.svg)](https://github.com/Nikhil00211/OWASP-Vulnerability-Scanner)
+| Project | What you can explore |
+| --- | --- |
+| [Web security scanner](https://github.com/Nikhil00211/OWASP-Vulnerability-Scanner) | Check HTML and JavaScript snippets for common risks and see suggested fixes. |
+| [SauceDemo QA](./qa-projects/saucedemo-login) | Run three Python and Playwright tests for successful login, lockout and invalid credentials. |
+| [Nexus Monitor](https://github.com/Nikhil00211/good-bad-analyzer) | Follow simulated machine readings and review alert histories in React and FastAPI. |
+| [HubSpot Deals ETL](https://github.com/Nikhil00211/hubspot-deals-etl) | Move CRM deal records into PostgreSQL with dlt. |
+| [Mutual Fund Analytics](https://github.com/Nikhil00211/MutualFundAnalytics) | Check fund identifiers before joining holdings, transactions and price histories. |
+| [Habit Quest](https://github.com/Nikhil00211/Habit-Quest) | Track routines, challenges and rewards in Flask. |
 
-[![hubspot-deals-etl](./assets/project-5.svg)](https://github.com/Nikhil00211/hubspot-deals-etl)
+## Other experiments
 
-[![MutualFundAnalytics](./assets/project-6.svg)](https://github.com/Nikhil00211/MutualFundAnalytics)
-
-## Stack
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,javascript,typescript&theme=dark" alt="Languages: python,javascript,typescript">
-
-**Web**
-
-<img src="https://skillicons.dev/icons?i=react,flask,fastapi,html,css&theme=dark" alt="Web: react,flask,fastapi,html,css">
-
-**Data and infrastructure**
-
-<img src="https://skillicons.dev/icons?i=postgres,docker,git,github&theme=dark" alt="Data and infrastructure: postgres,docker,git,github">
-
-
-## Learning and exploration
-
-| Focus | Direction |
-|---|---|
-| Local AI | Vision inference, Ollama and animated AI interfaces |
-| Cybersecurity | Web application security and defensive analysis |
-| Data engineering | ETL, validation and analytics |
-| Web engineering | Responsive interfaces and Three.js portfolio |
-
-## Engineering activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nikhil00211&theme=github-dark&hide_border=true" alt="Recent contribution activity" width="100%">
-
----
-
-Build with purpose. Engineer with precision.
+I’ve also been exploring [local vision models](https://github.com/Nikhil00211/smolvlm-realtime-webcam) and [voice interaction with Ollama](https://github.com/Nikhil00211/AnimeVtuberCompanion).
